@@ -1,0 +1,59 @@
+// SPDX-License-Identifier: GPL-3.0-only
+
+// Ported from Web K, morethanwords/tweb@1ae8c3d: `src/scss/partials/_chatVariables.scss`, `_chatBubble.scss`
+
+// `$bubble-margin` and `$bubble-margin-big`
+$gap: 0.125rem;
+$group-gap: 0.375rem;
+// The padding of `.service-msg`, in whole pixels
+$pill-padding-block: 0.25rem;
+$pill-padding-inline: 0.625rem;
+
+:root .MessageList {
+  --sticky-date-height: calc(1.25 * (var(--message-text-size, 1rem) - 0.0625rem) + #{2 * $pill-padding-block});
+
+  // Bubbles of one sender stand close together, so that they read as one shape. Files sent together have no gap.
+  .Message:not(.last-in-list, .is-in-document-group),
+  .Message.last-in-document-group:not(.last-in-list) {
+    margin-bottom: $gap;
+  }
+
+  .Message.last-in-group:not(.last-in-list) {
+    margin-bottom: $group-gap;
+  }
+
+  // A new bubble grows out of its own side (`.can-zoom-fade`), not out of the middle of the list
+  .Message {
+    transform-origin: left center;
+
+    &.own {
+      transform-origin: right center;
+    }
+  }
+
+  // The band behind a chosen message reaches halfway to its neighbors
+  .Message:not(.last-in-group)::before {
+    bottom: calc($gap / -2);
+  }
+
+  .Message:not(.first-in-group)::before {
+    top: calc($gap / -2);
+  }
+
+  // Dates, service messages and the unread mark are full pills with room for the marks above and below Arabic letters
+  .sticky-date > span,
+  .local-action-message > span,
+  .service-pill {
+    padding: $pill-padding-block $pill-padding-inline;
+  }
+}
+
+// `$bubble-border-radius-medium`. Bubbles on iOS keep the softer corners of its own messengers.
+body:not(.is-ios) .MessageList {
+  --border-radius-messages-small: 0.3125rem;
+}
+
+body.is-ios .MessageList,
+body.is-macos .MessageList {
+  --sticky-date-height: calc(var(--message-text-size, 1rem) + 0.09375rem + #{2 * $pill-padding-block});
+}

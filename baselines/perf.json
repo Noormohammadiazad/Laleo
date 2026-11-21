@@ -1,0 +1,32 @@
+[
+  {
+    "system": "darwin-arm64",
+    "calibrationMs": 19.8,
+    "firstChatListMs": 217.7,
+    "scrollCalls": 7123785,
+    "scrollLayouts": 137,
+    "scrollLayers": 228,
+    "scrollWorkMs": 2309,
+    "frameCount": 539,
+    "frameP50Ms": 16.7,
+    "frameP95Ms": 33.3,
+    "frameMaxMs": 33.4,
+    "longTaskCount": 0,
+    "longestTaskMs": 0
+  },
+  {
+    "system": "linux-x64",
+    "calibrationMs": 47.7,
+    "firstChatListMs": 436.3,
+    "scrollCalls": 6391383,
+    "scrollLayouts": 128,
+    "scrollLayers": 158,
+    "scrollWorkMs": 4052,
+    "frameCount": 485,
+    "frameP50Ms": 16.7,
+    "frameP95Ms": 33.4,
+    "frameMaxMs": 50,
+    "longTaskCount": 1,
+    "longestTaskMs": 51
+  }
+]

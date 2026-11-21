@@ -1,0 +1,20 @@
+{
+  "name": "@laleo/protocol",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adapter contract between the Laleo engine runtime and messaging backends",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./testkit": "./src/testkit/index.ts"
+  },
+  "files": [
+    "src",
+    "!src/**/*.test.ts"
+  ],
+  "scripts": {
+    "check:ts": "tsc -p tsconfig.json"
+  }
+}

@@ -1,0 +1,42 @@
+// SPDX-License-Identifier: GPL-3.0-only
+
+// Interfaces in right-to-left languages. Rows, menus and tabs set their direction themselves; the rules here cover the
+// text and the dialogs around them.
+
+html.is-rtl {
+  // Text of the side columns and the dialogs starts where its own row starts. The middle column keeps its alignment,
+  // since its header stays left-to-right.
+  body,
+  #LeftColumn,
+  #RightColumn {
+    text-align: start;
+  }
+
+  .modal-content,
+  .settings-item-description-larger,
+  .title-with-date {
+    direction: rtl;
+  }
+
+  // The lock covers the checkbox, which is on the right
+  .settings-folders-lock-icon {
+    right: 0;
+  }
+
+  // Names in another script line up with their row. `match-parent` resolves against the row, `start` would follow
+  // the direction of the name itself.
+  .ListItem[dir="rtl"] .title,
+  .ListItem[dir="rtl"] .subtitle {
+    // Chromium knows only the prefixed name
+    // stylelint-disable-next-line value-no-vendor-prefix
+    text-align: -webkit-match-parent;
+    text-align: match-parent;
+  }
+}
+
+// The same for any text that finds its own direction, without specificity so that a component's own alignment wins
+:where(html.is-rtl [dir="auto"]) {
+  // stylelint-disable-next-line value-no-vendor-prefix
+  text-align: -webkit-match-parent;
+  text-align: match-parent;
+}

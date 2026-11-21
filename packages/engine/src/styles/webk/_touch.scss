@@ -1,0 +1,38 @@
+// SPDX-License-Identifier: GPL-3.0-only
+
+// Ported from Web K, morethanwords/tweb@1ae8c3d: `src/scss/mixins/_linkPlate.scss`,
+// `partials/_linkPress.scss` and `partials/_ripple.scss`
+
+// A pressed link lights up in its own color, with a plate around each of its lines. The plate is only paint, so the
+// text does not wrap again under the finger.
+.text-entity-link:active {
+  --link-plate-color: color-mix(in srgb, currentColor 20%, transparent);
+
+  border-radius: 0.375em;
+  background-color: var(--link-plate-color);
+  box-decoration-break: clone;
+  box-shadow: 0 0 0 0.125rem var(--link-plate-color);
+}
+
+@keyframes webk-ripple {
+  from {
+    transform: scale(0.27);
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  to {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+// Under a finger a wave starts at the size of the fingertip and is over sooner
+@media (pointer: coarse) {
+  .ripple-container .ripple-wave {
+    animation: webk-ripple 400ms;
+  }
+}

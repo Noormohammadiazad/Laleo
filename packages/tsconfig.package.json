@@ -1,0 +1,27 @@
+{
+  // Standalone base for publishable packages: nothing is inherited from the app's config, whose JSX import source
+  // and path aliases would pull the app into every package. Packages run in the engine's worker, so they see the
+  // worker's globals (`Blob`, `AbortSignal`, `fetch`, `OffscreenCanvas`) and no DOM.
+  "compilerOptions": {
+    "target": "esnext",
+    "lib": [
+      "esnext",
+      "webworker"
+    ],
+    "types": [],
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noImplicitReturns": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "noEmit": true
+  },
+  // Tests run under Node and are type-checked with the root script config
+  "exclude": [
+    "**/*.test.ts"
+  ]
+}

@@ -1,0 +1,23 @@
+import { IS_TOUCH_ENV, MouseButton } from '../util/browser/windowEnvironment';
+import useLastCallback from './useLastCallback';
+
+type EventArg<E> = React.MouseEvent<E>;
+type EventHandler<E> = (e: EventArg<E>) => void;
+
+export function useFastClick<T extends HTMLDivElement | HTMLButtonElement>(callback?: EventHandler<T>) {
+  const handler = useLastCallback((e: EventArg<T>) => {
+    if (e.type === 'mousedown' && (e.button !== MouseButton.Main || !e.detail)) {
+      return;
+    }
+    // Keys and screen readers click without a pointer, which `detail` shows
+    if (e.type === 'click' && !IS_TOUCH_ENV && e.detail) {
+      return;
+    }
+
+    callback!(e);
+  });
+
+  return IS_TOUCH_ENV
+    ? { handleClick: callback ? handler : undefined }
+    : { handleClick: callback ? handler : undefined, handleMouseDown: callback ? handler : undefined };
+}

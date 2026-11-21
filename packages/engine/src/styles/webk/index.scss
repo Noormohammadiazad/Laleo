@@ -1,0 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-only
+
+// Details of Web K (morethanwords/tweb@1ae8c3d, Copyright (C) Eduard Kuzmenko and the Web K contributors),
+// layered over Web A's styles. They win by specificity and never by order, since the styles of components load later.
+
+@use "messages";
+@use "touch";

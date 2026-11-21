@@ -1,0 +1,20 @@
+// SPDX-License-Identifier: GPL-3.0-only
+
+// Shows the keyboard focus to everybody who moves with Tab; text fields have their caret.
+// Inside the control, because rows and lists clip what is around it.
+// In the first layer, because `!important` there wins over the `outline: none !important` of the components.
+@layer reset {
+  .is-tab-navigation {
+    :focus-visible:not(input, textarea, [contenteditable='true']),
+    :is(label, span):has(> input:is([type='checkbox'], [type='radio']):focus-visible) {
+      outline: 2px solid var(--color-text) !important;
+      outline-offset: -2px !important;
+    }
+
+    // Above the copy of the tabs that shows the active one
+    [role='tab']:focus-visible {
+      position: relative !important;
+      z-index: 1 !important;
+    }
+  }
+}

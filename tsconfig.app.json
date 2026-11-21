@@ -1,0 +1,38 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": [
+      "dom",
+      "webworker",
+      "esnext"
+    ],
+    "jsx": "react-jsx",
+    "jsxImportSource": "@teact",
+    "paths": {
+      "@teact": ["./packages/engine/src/lib/teact/teact.ts"],
+      "@teact/*": ["./packages/engine/src/lib/teact/*"],
+      "@gili/*": ["./packages/engine/src/components/gili/*"],
+      "qr-code-styling": ["./packages/engine/src/@types/qr-code-styling"]
+    },
+    "types": [
+      "dom-chromium-ai",
+      "dom-view-transitions",
+      "vite/client"
+    ],
+    "tsBuildInfoFile": ".cache/.tsconfig.app.tsbuildinfo"
+  },
+  "include": [
+    "packages/engine/src",
+    "packages/engine/entries",
+    "apps/web",
+    "apps/standalone",
+    "examples"
+  ],
+  "exclude": [
+    "examples/*/vite.config.js",
+    "apps/web/fixture/vitePlugin.ts",
+    "packages/engine/src/lib/widget-sandbox",
+    "packages/engine/src/**/*.test.ts",
+    "packages/engine/src/**/*.test.tsx"
+  ]
+}

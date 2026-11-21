@@ -1,0 +1,19 @@
+{
+  "name": "laleo-example-vanilla",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "server": "laleo-server",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@laleo/adapter-websocket": "^1.0.0",
+    "laleo": "^1.0.0"
+  },
+  "devDependencies": {
+    "@laleo/vite": "^1.0.0",
+    "vite": "^8.0.0"
+  }
+}

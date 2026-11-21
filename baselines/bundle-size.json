@@ -1,0 +1,1037 @@
+{
+  "note": "Production build sizes, gzip measured with fflate; regenerate with `npm run build:production && npm run baseline:size`",
+  "initial": {
+    "bytes": 940047,
+    "gzipBytes": 316202,
+    "count": 9,
+    "files": {
+      "assets/index.js": {
+        "bytes": 9952,
+        "gzipBytes": 5119,
+        "count": 1
+      },
+      "assets/rolldown-runtime.js": {
+        "bytes": 779,
+        "gzipBytes": 449,
+        "count": 1
+      },
+      "assets/src.css": {
+        "bytes": 171337,
+        "gzipBytes": 44679,
+        "count": 1
+      },
+      "assets/src.js": {
+        "bytes": 752620,
+        "gzipBytes": 263749,
+        "count": 1
+      },
+      "compatTest.js": {
+        "bytes": 3462,
+        "gzipBytes": 1231,
+        "count": 1
+      },
+      "initialChat.js": {
+        "bytes": 279,
+        "gzipBytes": 231,
+        "count": 1
+      },
+      "skeleton-snapshot.css": {
+        "bytes": 104,
+        "gzipBytes": 104,
+        "count": 1
+      },
+      "view-transitions.css": {
+        "bytes": 1410,
+        "gzipBytes": 535,
+        "count": 1
+      },
+      "wallpaper-snapshot.css": {
+        "bytes": 104,
+        "gzipBytes": 105,
+        "count": 1
+      }
+    }
+  },
+  "chunks": {
+    "asset.js": {
+      "bytes": 12212,
+      "gzipBytes": 5113,
+      "count": 1
+    },
+    "assets/1c.js": {
+      "bytes": 55088,
+      "gzipBytes": 10608,
+      "count": 1
+    },
+    "assets/APEv2Parser.js": {
+      "bytes": 69,
+      "gzipBytes": 77,
+      "count": 1
+    },
+    "assets/AbstractID3v1Parser.js": {
+      "bytes": 549,
+      "gzipBytes": 383,
+      "count": 1
+    },
+    "assets/ActionMessage.css": {
+      "bytes": 23599,
+      "gzipBytes": 5961,
+      "count": 1
+    },
+    "assets/ActionMessage.js": {
+      "bytes": 107043,
+      "gzipBytes": 39516,
+      "count": 1
+    },
+    "assets/AiffParser.js": {
+      "bytes": 4761,
+      "gzipBytes": 2035,
+      "count": 1
+    },
+    "assets/AmrParser.js": {
+      "bytes": 2984,
+      "gzipBytes": 1346,
+      "count": 1
+    },
+    "assets/AsfParser.js": {
+      "bytes": 19434,
+      "gzipBytes": 6764,
+      "count": 1
+    },
+    "assets/AvatarEditable.css": {
+      "bytes": 1648,
+      "gzipBytes": 573,
+      "count": 1
+    },
+    "assets/AvatarEditable.js": {
+      "bytes": 1605,
+      "gzipBytes": 892,
+      "count": 1
+    },
+    "assets/AvatarEditor.js": {
+      "bytes": 628,
+      "gzipBytes": 441,
+      "count": 1
+    },
+    "assets/BasicParser.js": {
+      "bytes": 17292,
+      "gzipBytes": 6323,
+      "count": 1
+    },
+    "assets/CafParser.js": {
+      "bytes": 8321,
+      "gzipBytes": 2870,
+      "count": 1
+    },
+    "assets/DropArea.css": {
+      "bytes": 13793,
+      "gzipBytes": 3946,
+      "count": 1
+    },
+    "assets/DropArea.js": {
+      "bytes": 53231,
+      "gzipBytes": 21256,
+      "count": 1
+    },
+    "assets/DsdiffParser.js": {
+      "bytes": 4481,
+      "gzipBytes": 1577,
+      "count": 1
+    },
+    "assets/DsfParser.js": {
+      "bytes": 2547,
+      "gzipBytes": 1048,
+      "count": 1
+    },
+    "assets/EmbeddedID3v2.js": {
+      "bytes": 555,
+      "gzipBytes": 398,
+      "count": 1
+    },
+    "assets/ExpiryInput.css": {
+      "bytes": 297,
+      "gzipBytes": 216,
+      "count": 1
+    },
+    "assets/ExpiryInput.js": {
+      "bytes": 4335,
+      "gzipBytes": 2043,
+      "count": 1
+    },
+    "assets/FlacParser.js": {
+      "bytes": 7763,
+      "gzipBytes": 3131,
+      "count": 1
+    },
+    "assets/FlacStream.js": {
+      "bytes": 3465,
+      "gzipBytes": 1457,
+      "count": 1
+    },
+    "assets/FloatingActionButton.css": {
+      "bytes": 1147,
+      "gzipBytes": 513,
+      "count": 1
+    },
+    "assets/FloatingActionButton.js": {
+      "bytes": 2054,
+      "gzipBytes": 970,
+      "count": 1
+    },
+    "assets/FrameParser.js": {
+      "bytes": 12045,
+      "gzipBytes": 4574,
+      "count": 1
+    },
+    "assets/FullNameTitle.css": {
+      "bytes": 9036,
+      "gzipBytes": 2636,
+      "count": 1
+    },
+    "assets/FullNameTitle.js": {
+      "bytes": 17996,
+      "gzipBytes": 7729,
+      "count": 1
+    },
+    "assets/ID3v2Parser.js": {
+      "bytes": 7536,
+      "gzipBytes": 3341,
+      "count": 1
+    },
+    "assets/ListItem.css": {
+      "bytes": 9436,
+      "gzipBytes": 2155,
+      "count": 1
+    },
+    "assets/ListItem.js": {
+      "bytes": 4951,
+      "gzipBytes": 2234,
+      "count": 1
+    },
+    "assets/LovelyChart.js": {
+      "bytes": 94777,
+      "gzipBytes": 33075,
+      "count": 1
+    },
+    "assets/MP4Parser.js": {
+      "bytes": 36448,
+      "gzipBytes": 11570,
+      "count": 1
+    },
+    "assets/MatroskaParser.js": {
+      "bytes": 23750,
+      "gzipBytes": 7563,
+      "count": 1
+    },
+    "assets/MediaEditor.async.js": {
+      "bytes": 205,
+      "gzipBytes": 191,
+      "count": 1
+    },
+    "assets/Modal.css": {
+      "bytes": 15039,
+      "gzipBytes": 4260,
+      "count": 1
+    },
+    "assets/Modal.js": {
+      "bytes": 26616,
+      "gzipBytes": 11169,
+      "count": 1
+    },
+    "assets/MpegParser.js": {
+      "bytes": 19036,
+      "gzipBytes": 5734,
+      "count": 1
+    },
+    "assets/MusepackParser.js": {
+      "bytes": 5756,
+      "gzipBytes": 2101,
+      "count": 1
+    },
+    "assets/OggParser.js": {
+      "bytes": 12255,
+      "gzipBytes": 4379,
+      "count": 1
+    },
+    "assets/PasswordForm.css": {
+      "bytes": 274,
+      "gzipBytes": 202,
+      "count": 1
+    },
+    "assets/PasswordForm.js": {
+      "bytes": 2289,
+      "gzipBytes": 1212,
+      "count": 1
+    },
+    "assets/PasswordMonkey.css": {
+      "bytes": 477,
+      "gzipBytes": 271,
+      "count": 1
+    },
+    "assets/PasswordMonkey.js": {
+      "bytes": 694,
+      "gzipBytes": 464,
+      "count": 1
+    },
+    "assets/PickerSearchField.css": {
+      "bytes": 5938,
+      "gzipBytes": 2006,
+      "count": 1
+    },
+    "assets/PickerSearchField.js": {
+      "bytes": 43094,
+      "gzipBytes": 14479,
+      "count": 1
+    },
+    "assets/ReactionSelector.css": {
+      "bytes": 15582,
+      "gzipBytes": 3766,
+      "count": 1
+    },
+    "assets/ReactionSelector.js": {
+      "bytes": 27305,
+      "gzipBytes": 11505,
+      "count": 1
+    },
+    "assets/SquareTabList.css": {
+      "bytes": 456,
+      "gzipBytes": 280,
+      "count": 1
+    },
+    "assets/SquareTabList.js": {
+      "bytes": 3166,
+      "gzipBytes": 1464,
+      "count": 1
+    },
+    "assets/TLottie.js": {
+      "bytes": 9805,
+      "gzipBytes": 3229,
+      "count": 1
+    },
+    "assets/TableAboutModal.css": {
+      "bytes": 5281,
+      "gzipBytes": 1907,
+      "count": 1
+    },
+    "assets/TableAboutModal.js": {
+      "bytes": 20355,
+      "gzipBytes": 7575,
+      "count": 1
+    },
+    "assets/Temml-Local.css": {
+      "bytes": 5137,
+      "gzipBytes": 1797,
+      "count": 1
+    },
+    "assets/TokenizerView.js": {
+      "bytes": 3513,
+      "gzipBytes": 1192,
+      "count": 1
+    },
+    "assets/TransferBetweenPeers.css": {
+      "bytes": 24389,
+      "gzipBytes": 5853,
+      "count": 1
+    },
+    "assets/TransferBetweenPeers.js": {
+      "bytes": 45381,
+      "gzipBytes": 18029,
+      "count": 1
+    },
+    "assets/VorbisStream.js": {
+      "bytes": 8894,
+      "gzipBytes": 3579,
+      "count": 1
+    },
+    "assets/WalletAddressGroups.css": {
+      "bytes": 2979,
+      "gzipBytes": 1129,
+      "count": 1
+    },
+    "assets/WalletAddressGroups.js": {
+      "bytes": 6317,
+      "gzipBytes": 2841,
+      "count": 1
+    },
+    "assets/WalletAppIcon.css": {
+      "bytes": 7435,
+      "gzipBytes": 2475,
+      "count": 1
+    },
+    "assets/WalletAppIcon.js": {
+      "bytes": 18114,
+      "gzipBytes": 8582,
+      "count": 1
+    },
+    "assets/WavPackParser.js": {
+      "bytes": 4603,
+      "gzipBytes": 2017,
+      "count": 1
+    },
+    "assets/WaveParser.js": {
+      "bytes": 9091,
+      "gzipBytes": 3376,
+      "count": 1
+    },
+    "assets/ada.js": {
+      "bytes": 2007,
+      "gzipBytes": 936,
+      "count": 1
+    },
+    "assets/aiMessageEditor.js": {
+      "bytes": 1302,
+      "gzipBytes": 703,
+      "count": 1
+    },
+    "assets/aiRewriteReveal.js": {
+      "bytes": 3500,
+      "gzipBytes": 1682,
+      "count": 1
+    },
+    "assets/ar.js": {
+      "bytes": 488614,
+      "gzipBytes": 102844,
+      "count": 1
+    },
+    "assets/arduino.js": {
+      "bytes": 9551,
+      "gzipBytes": 4543,
+      "count": 1
+    },
+    "assets/armasm.js": {
+      "bytes": 3380,
+      "gzipBytes": 1989,
+      "count": 1
+    },
+    "assets/auth.js": {
+      "bytes": 3800,
+      "gzipBytes": 1759,
+      "count": 1
+    },
+    "assets/authCard.css": {
+      "bytes": 1215,
+      "gzipBytes": 498,
+      "count": 1
+    },
+    "assets/authCard.js": {
+      "bytes": 1919,
+      "gzipBytes": 1085,
+      "count": 1
+    },
+    "assets/bash.js": {
+      "bytes": 2844,
+      "gzipBytes": 1588,
+      "count": 1
+    },
+    "assets/basic.js": {
+      "bytes": 1539,
+      "gzipBytes": 948,
+      "count": 1
+    },
+    "assets/c.js": {
+      "bytes": 4573,
+      "gzipBytes": 2065,
+      "count": 1
+    },
+    "assets/calls.css": {
+      "bytes": 15419,
+      "gzipBytes": 4100,
+      "count": 1
+    },
+    "assets/calls.js": {
+      "bytes": 179828,
+      "gzipBytes": 58077,
+      "count": 2
+    },
+    "assets/core.js": {
+      "bytes": 77392,
+      "gzipBytes": 25301,
+      "count": 2
+    },
+    "assets/cpp.js": {
+      "bytes": 5621,
+      "gzipBytes": 2559,
+      "count": 1
+    },
+    "assets/crop.js": {
+      "bytes": 2096,
+      "gzipBytes": 884,
+      "count": 1
+    },
+    "assets/csharp.js": {
+      "bytes": 3933,
+      "gzipBytes": 1623,
+      "count": 1
+    },
+    "assets/css.js": {
+      "bytes": 12075,
+      "gzipBytes": 4427,
+      "count": 1
+    },
+    "assets/dart.js": {
+      "bytes": 2332,
+      "gzipBytes": 1159,
+      "count": 1
+    },
+    "assets/decoderWorker.min.js": {
+      "bytes": 21939,
+      "gzipBytes": 6848,
+      "count": 1
+    },
+    "assets/diamond.js": {
+      "bytes": 2889,
+      "gzipBytes": 1479,
+      "count": 1
+    },
+    "assets/dist-js.js": {
+      "bytes": 5901,
+      "gzipBytes": 2514,
+      "count": 4
+    },
+    "assets/dockerfile.js": {
+      "bytes": 453,
+      "gzipBytes": 354,
+      "count": 1
+    },
+    "assets/editor.css": {
+      "bytes": 6519,
+      "gzipBytes": 2042,
+      "count": 1
+    },
+    "assets/editor.js": {
+      "bytes": 25640,
+      "gzipBytes": 11257,
+      "count": 1
+    },
+    "assets/elixir.js": {
+      "bytes": 2419,
+      "gzipBytes": 1093,
+      "count": 1
+    },
+    "assets/emoji-data.js": {
+      "bytes": 55591,
+      "gzipBytes": 16596,
+      "count": 1
+    },
+    "assets/emojiSearch.js": {
+      "bytes": 1174,
+      "gzipBytes": 682,
+      "count": 1
+    },
+    "assets/encoderWorker.min.js": {
+      "bytes": 339425,
+      "gzipBytes": 170398,
+      "count": 2
+    },
+    "assets/erlang.js": {
+      "bytes": 2523,
+      "gzipBytes": 1167,
+      "count": 1
+    },
+    "assets/event.js": {
+      "bytes": 1394,
+      "gzipBytes": 685,
+      "count": 1
+    },
+    "assets/extra.css": {
+      "bytes": 250132,
+      "gzipBytes": 54149,
+      "count": 1
+    },
+    "assets/extra.js": {
+      "bytes": 1066218,
+      "gzipBytes": 360936,
+      "count": 1
+    },
+    "assets/fa.js": {
+      "bytes": 413889,
+      "gzipBytes": 90961,
+      "count": 1
+    },
+    "assets/fallback.js": {
+      "bytes": 306554,
+      "gzipBytes": 81650,
+      "count": 1
+    },
+    "assets/fastBlur.js": {
+      "bytes": 2614,
+      "gzipBytes": 1194,
+      "count": 1
+    },
+    "assets/formatUsername.js": {
+      "bytes": 177,
+      "gzipBytes": 173,
+      "count": 1
+    },
+    "assets/go.js": {
+      "bytes": 1486,
+      "gzipBytes": 736,
+      "count": 1
+    },
+    "assets/gpu.js": {
+      "bytes": 57060,
+      "gzipBytes": 18158,
+      "count": 1
+    },
+    "assets/handlebars.js": {
+      "bytes": 2188,
+      "gzipBytes": 949,
+      "count": 1
+    },
+    "assets/haskell.js": {
+      "bytes": 2178,
+      "gzipBytes": 993,
+      "count": 1
+    },
+    "assets/highlightCode.js": {
+      "bytes": 29707,
+      "gzipBytes": 10430,
+      "count": 1
+    },
+    "assets/icon.js": {
+      "bytes": 3866,
+      "gzipBytes": 1895,
+      "count": 1
+    },
+    "assets/id3v2.js": {
+      "bytes": 1107,
+      "gzipBytes": 677,
+      "count": 1
+    },
+    "assets/index.js": {
+      "bytes": 9952,
+      "gzipBytes": 5119,
+      "count": 1
+    },
+    "assets/ini.js": {
+      "bytes": 967,
+      "gzipBytes": 572,
+      "count": 1
+    },
+    "assets/java.js": {
+      "bytes": 2765,
+      "gzipBytes": 1251,
+      "count": 1
+    },
+    "assets/javascript.js": {
+      "bytes": 6366,
+      "gzipBytes": 2659,
+      "count": 1
+    },
+    "assets/json.js": {
+      "bytes": 628,
+      "gzipBytes": 449,
+      "count": 1
+    },
+    "assets/kotlin.js": {
+      "bytes": 3366,
+      "gzipBytes": 1448,
+      "count": 1
+    },
+    "assets/latex.js": {
+      "bytes": 3447,
+      "gzipBytes": 1540,
+      "count": 1
+    },
+    "assets/layerFrames.js": {
+      "bytes": 18637,
+      "gzipBytes": 6708,
+      "count": 1
+    },
+    "assets/layers.js": {
+      "bytes": 9835,
+      "gzipBytes": 4431,
+      "count": 1
+    },
+    "assets/lisp.js": {
+      "bytes": 1167,
+      "gzipBytes": 665,
+      "count": 1
+    },
+    "assets/lua.js": {
+      "bytes": 1922,
+      "gzipBytes": 1096,
+      "count": 1
+    },
+    "assets/main.css": {
+      "bytes": 95548,
+      "gzipBytes": 17872,
+      "count": 1
+    },
+    "assets/main.js": {
+      "bytes": 599008,
+      "gzipBytes": 186925,
+      "count": 1
+    },
+    "assets/makefile.js": {
+      "bytes": 1091,
+      "gzipBytes": 621,
+      "count": 1
+    },
+    "assets/markdown.js": {
+      "bytes": 2135,
+      "gzipBytes": 942,
+      "count": 1
+    },
+    "assets/matlab.js": {
+      "bytes": 2279,
+      "gzipBytes": 1224,
+      "count": 1
+    },
+    "assets/messageCopy.css": {
+      "bytes": 27969,
+      "gzipBytes": 6862,
+      "count": 1
+    },
+    "assets/messageCopy.js": {
+      "bytes": 729592,
+      "gzipBytes": 240337,
+      "count": 1
+    },
+    "assets/model.js": {
+      "bytes": 2657,
+      "gzipBytes": 1485,
+      "count": 1
+    },
+    "assets/nginx.js": {
+      "bytes": 1538,
+      "gzipBytes": 757,
+      "count": 1
+    },
+    "assets/objectivec.js": {
+      "bytes": 2650,
+      "gzipBytes": 1454,
+      "count": 1
+    },
+    "assets/perl.js": {
+      "bytes": 4241,
+      "gzipBytes": 1943,
+      "count": 1
+    },
+    "assets/php.js": {
+      "bytes": 6144,
+      "gzipBytes": 2562,
+      "count": 1
+    },
+    "assets/plaintext.js": {
+      "bytes": 152,
+      "gzipBytes": 157,
+      "count": 1
+    },
+    "assets/powershell.js": {
+      "bytes": 4399,
+      "gzipBytes": 2182,
+      "count": 1
+    },
+    "assets/python.js": {
+      "bytes": 3363,
+      "gzipBytes": 1501,
+      "count": 1
+    },
+    "assets/qr-code-styling.js": {
+      "bytes": 46544,
+      "gzipBytes": 14318,
+      "count": 1
+    },
+    "assets/r.js": {
+      "bytes": 2945,
+      "gzipBytes": 1441,
+      "count": 1
+    },
+    "assets/recorder.min.js": {
+      "bytes": 8095,
+      "gzipBytes": 2620,
+      "count": 1
+    },
+    "assets/recorderWorklet.js": {
+      "bytes": 1165,
+      "gzipBytes": 506,
+      "count": 1
+    },
+    "assets/resolveTransitionName.css": {
+      "bytes": 1705,
+      "gzipBytes": 628,
+      "count": 1
+    },
+    "assets/resolveTransitionName.js": {
+      "bytes": 1127,
+      "gzipBytes": 681,
+      "count": 1
+    },
+    "assets/rolldown-runtime.js": {
+      "bytes": 779,
+      "gzipBytes": 449,
+      "count": 1
+    },
+    "assets/ruby.js": {
+      "bytes": 3827,
+      "gzipBytes": 1749,
+      "count": 1
+    },
+    "assets/rust.js": {
+      "bytes": 2764,
+      "gzipBytes": 1465,
+      "count": 1
+    },
+    "assets/scheme.js": {
+      "bytes": 3323,
+      "gzipBytes": 1529,
+      "count": 1
+    },
+    "assets/scss.js": {
+      "bytes": 13177,
+      "gzipBytes": 4865,
+      "count": 1
+    },
+    "assets/shell.js": {
+      "bytes": 271,
+      "gzipBytes": 242,
+      "count": 1
+    },
+    "assets/smalltalk.js": {
+      "bytes": 648,
+      "gzipBytes": 426,
+      "count": 1
+    },
+    "assets/speechRecognition.css": {
+      "bytes": 19703,
+      "gzipBytes": 4775,
+      "count": 1
+    },
+    "assets/speechRecognition.js": {
+      "bytes": 77663,
+      "gzipBytes": 29662,
+      "count": 1
+    },
+    "assets/sql.js": {
+      "bytes": 5602,
+      "gzipBytes": 2451,
+      "count": 1
+    },
+    "assets/src.css": {
+      "bytes": 171337,
+      "gzipBytes": 44679,
+      "count": 1
+    },
+    "assets/src.js": {
+      "bytes": 752620,
+      "gzipBytes": 263749,
+      "count": 1
+    },
+    "assets/standalone.js": {
+      "bytes": 6374,
+      "gzipBytes": 2699,
+      "count": 1
+    },
+    "assets/star3d.js": {
+      "bytes": 17398,
+      "gzipBytes": 6882,
+      "count": 1
+    },
+    "assets/stars.css": {
+      "bytes": 63318,
+      "gzipBytes": 15141,
+      "count": 1
+    },
+    "assets/stars.js": {
+      "bytes": 176836,
+      "gzipBytes": 62160,
+      "count": 1
+    },
+    "assets/stories.css": {
+      "bytes": 21384,
+      "gzipBytes": 5859,
+      "count": 1
+    },
+    "assets/stories.js": {
+      "bytes": 61815,
+      "gzipBytes": 23953,
+      "count": 1
+    },
+    "assets/swift.js": {
+      "bytes": 8113,
+      "gzipBytes": 3605,
+      "count": 1
+    },
+    "assets/temml.js": {
+      "bytes": 206594,
+      "gzipBytes": 62314,
+      "count": 1
+    },
+    "assets/twig.js": {
+      "bytes": 2211,
+      "gzipBytes": 1177,
+      "count": 1
+    },
+    "assets/typelanguage.js": {
+      "bytes": 1051,
+      "gzipBytes": 474,
+      "count": 1
+    },
+    "assets/typescript.js": {
+      "bytes": 7623,
+      "gzipBytes": 3134,
+      "count": 1
+    },
+    "assets/useConnectionStatus.css": {
+      "bytes": 214935,
+      "gzipBytes": 40975,
+      "count": 1
+    },
+    "assets/useConnectionStatus.js": {
+      "bytes": 374083,
+      "gzipBytes": 137442,
+      "count": 1
+    },
+    "assets/useFolderManager.js": {
+      "bytes": 2852,
+      "gzipBytes": 1460,
+      "count": 1
+    },
+    "assets/useIntervalForceUpdate.css": {
+      "bytes": 459,
+      "gzipBytes": 289,
+      "count": 1
+    },
+    "assets/useIntervalForceUpdate.js": {
+      "bytes": 1563,
+      "gzipBytes": 949,
+      "count": 1
+    },
+    "assets/useLongPress.css": {
+      "bytes": 43652,
+      "gzipBytes": 7961,
+      "count": 1
+    },
+    "assets/useLongPress.js": {
+      "bytes": 117027,
+      "gzipBytes": 43929,
+      "count": 1
+    },
+    "assets/useRichEditor.css": {
+      "bytes": 12378,
+      "gzipBytes": 3772,
+      "count": 1
+    },
+    "assets/useRichEditor.js": {
+      "bytes": 27005,
+      "gzipBytes": 11494,
+      "count": 1
+    },
+    "assets/useTimeout.js": {
+      "bytes": 233,
+      "gzipBytes": 206,
+      "count": 1
+    },
+    "assets/wallet.css": {
+      "bytes": 52464,
+      "gzipBytes": 13375,
+      "count": 1
+    },
+    "assets/wallet.js": {
+      "bytes": 258303,
+      "gzipBytes": 102805,
+      "count": 1
+    },
+    "assets/waveWorker.min.js": {
+      "bytes": 6345,
+      "gzipBytes": 2362,
+      "count": 1
+    },
+    "assets/widget-sandbox.js": {
+      "bytes": 240621,
+      "gzipBytes": 78976,
+      "count": 1
+    },
+    "assets/window.js": {
+      "bytes": 13578,
+      "gzipBytes": 3336,
+      "count": 1
+    },
+    "assets/xml.js": {
+      "bytes": 1910,
+      "gzipBytes": 793,
+      "count": 1
+    },
+    "assets/yaml.js": {
+      "bytes": 1878,
+      "gzipBytes": 866,
+      "count": 1
+    },
+    "compatTest.js": {
+      "bytes": 3462,
+      "gzipBytes": 1231,
+      "count": 1
+    },
+    "gpuCanvas.worker.js": {
+      "bytes": 41012,
+      "gzipBytes": 12934,
+      "count": 1
+    },
+    "index.worker.js": {
+      "bytes": 10710,
+      "gzipBytes": 4751,
+      "count": 1
+    },
+    "initialChat.js": {
+      "bytes": 279,
+      "gzipBytes": 231,
+      "count": 1
+    },
+    "latex.worker.js": {
+      "bytes": 610,
+      "gzipBytes": 442,
+      "count": 1
+    },
+    "service.worker.js": {
+      "bytes": 23984,
+      "gzipBytes": 9153,
+      "count": 1
+    },
+    "sharedState.worker.js": {
+      "bytes": 2283,
+      "gzipBytes": 1095,
+      "count": 1
+    },
+    "skeleton-snapshot.css": {
+      "bytes": 104,
+      "gzipBytes": 104,
+      "count": 1
+    },
+    "snowfall.worker.js": {
+      "bytes": 2864,
+      "gzipBytes": 1451,
+      "count": 1
+    },
+    "speech.worker.js": {
+      "bytes": 7939,
+      "gzipBytes": 3539,
+      "count": 1
+    },
+    "videoProcessing.worker.js": {
+      "bytes": 597068,
+      "gzipBytes": 159460,
+      "count": 1
+    },
+    "view-transitions.css": {
+      "bytes": 1410,
+      "gzipBytes": 535,
+      "count": 1
+    },
+    "wallpaper-snapshot.css": {
+      "bytes": 104,
+      "gzipBytes": 105,
+      "count": 1
+    },
+    "widgetSandbox.worker.js": {
+      "bytes": 642231,
+      "gzipBytes": 199846,
+      "count": 1
+    },
+    "worker.js": {
+      "bytes": 360711,
+      "gzipBytes": 123102,
+      "count": 1
+    }
+  }
+}

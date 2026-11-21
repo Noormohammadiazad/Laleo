@@ -1,0 +1,72 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
+
+/* The faces for interfaces in Arabic script. A browser downloads one only when text on the page needs it. */
+
+/* Persian */
+@font-face {
+  font-family: Vazirmatn;
+  font-weight: 100 900;
+
+  font-display: swap;
+  src: url('@fontsource-variable/vazirmatn/files/vazirmatn-arabic-wght-normal.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC;
+}
+
+/* Arabic */
+@font-face {
+  font-family: "Noto Sans Arabic";
+  font-weight: 100 900;
+
+  font-display: swap;
+  src: url('@fontsource-variable/noto-sans-arabic/files/noto-sans-arabic-arabic-wght-normal.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC;
+}
+
+html[lang="ar"],
+html[lang="ar"] body {
+  --font-family:
+ "Noto Sans Arabic",
+ "Roboto",
+ -apple-system,
+ BlinkMacSystemFont,
+ "Apple Color Emoji",
+ "Segoe UI",
+    Oxygen,
+ Ubuntu,
+ Cantarell,
+ "Fira Sans",
+ "Droid Sans",
+ "Helvetica Neue",
+ sans-serif;
+}
+
+html[lang="ar"] body.is-ios,
+html[lang="ar"] body.is-macos {
+  --font-family:
+ "Noto Sans Arabic",
+ -apple-system,
+ BlinkMacSystemFont,
+ "Roboto",
+ "Apple Color Emoji",
+ "Segoe UI",
+    Oxygen,
+ Ubuntu,
+ Cantarell,
+ "Fira Sans",
+ "Droid Sans",
+ "Helvetica Neue",
+ sans-serif;
+}
+
+/* The rounded and condensed faces have no Arabic script, so it would fall through to whatever the system has */
+html[lang="fa"],
+html[lang="fa"] body {
+  --font-family-rounded: "Nunito", "Vazirmatn", "Roboto", "Helvetica Neue", sans-serif;
+  --font-family-condensed: "Roboto Condensed", "Vazirmatn", "Roboto", "Helvetica Neue", sans-serif;
+}
+
+html[lang="ar"],
+html[lang="ar"] body {
+  --font-family-rounded: "Nunito", "Noto Sans Arabic", "Roboto", "Helvetica Neue", sans-serif;
+  --font-family-condensed: "Roboto Condensed", "Noto Sans Arabic", "Roboto", "Helvetica Neue", sans-serif;
+}

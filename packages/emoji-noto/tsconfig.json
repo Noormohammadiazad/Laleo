@@ -1,0 +1,12 @@
+{
+  "extends": "../tsconfig.package.json",
+  "compilerOptions": {
+    // The pack is read by the build, not by the app
+    "types": [
+      "node"
+    ]
+  },
+  "include": [
+    "src"
+  ]
+}

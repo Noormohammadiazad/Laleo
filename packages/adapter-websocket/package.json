@@ -1,0 +1,19 @@
+{
+  "name": "@laleo/adapter-websocket",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reference network backend for Laleo: a WebSocket adapter and the small Node server it talks to",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./server": "./src/server/index.ts"
+  },
+  "dependencies": {
+    "@laleo/protocol": "1.0.0"
+  },
+  "scripts": {
+    "check:ts": "tsc -p tsconfig.json"
+  }
+}

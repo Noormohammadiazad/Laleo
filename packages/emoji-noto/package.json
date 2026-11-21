@@ -1,0 +1,26 @@
+{
+  "name": "@laleo/emoji-noto",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Noto Color Emoji as an emoji pack for Laleo",
+  "license": "GPL-3.0-only AND Apache-2.0 AND OFL-1.1 AND MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./emoji-data.json": "./emoji-data.json"
+  },
+  "files": [
+    "src",
+    "images",
+    "emoji-data.json",
+    "codes.json"
+  ],
+  "dependencies": {
+    "@iconify-json/noto": "^1.2.10",
+    "emoji-datasource-google": "^16.0.0"
+  },
+  "scripts": {
+    "check:ts": "tsc -p tsconfig.json"
+  }
+}

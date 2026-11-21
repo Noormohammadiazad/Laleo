@@ -1,0 +1,138 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check out
+        uses: actions/checkout@v5
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version-file: .node-version
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Verify
+        run: npm run verify
+
+      - name: Build
+        env:
+          # Where GitHub Pages serves this repository, for the links and previews that need a full address
+          BASE_URL: >-
+            ${{ github.repository == 'Noormohammadiazad/Laleo' && 'https://mammadali.ir/Laleo/'
+            || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
+        run: npm run build:production
+
+      - name: Check the build for brand names and license texts
+        run: npm run check:brand -- dist && npm run check:legal -- dist
+
+      - name: Check bundle size
+        run: npm run check:size
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: The built site below a path
+        # Serves `dist` like GitHub Pages does and visits the demo
+        run: npm run test:site
+
+      - name: Packages in a new project
+        # Packs what would be published, installs it into the examples and uses them in a browser, over a network server
+        run: npm run test:package
+
+      - name: Performance budgets
+        # The budgets for times grow on slow runners; those for counted work do not
+        run: npm run test:perf
+
+      - name: Performance measurements
+        if: always()
+        run: cat test-results/perf/scroll.json || true
+
+      - name: Upload test report
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results-verify
+          path: test-results/
+          retention-days: 7
+
+      - name: Upload site
+        if: >-
+          github.event_name == 'push' && github.ref == 'refs/heads/main'
+          && (github.repository == 'Noormohammadiazad/Laleo' || vars.LALEO_DEPLOY_PAGES == 'true')
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  end-to-end:
+    name: End-to-end tests and goldens
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4, 5, 6]
+    steps:
+      - name: Check out
+        uses: actions/checkout@v5
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version-file: .node-version
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Test
+        # The browser of Playwright's container image draws the screenshots, as on every other machine
+        run: npm run test:goldens -- --shard=${{ matrix.shard }}/6
+
+      - name: Upload test report
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results-${{ matrix.shard }}
+          path: test-results/
+          retention-days: 7
+
+  deploy:
+    name: Deploy
+    needs: [verify, end-to-end]
+    # Copies of the repository may not have Pages turned on, so they opt in with a variable
+    if: >-
+      github.event_name == 'push' && github.ref == 'refs/heads/main'
+      && (github.repository == 'Noormohammadiazad/Laleo' || vars.LALEO_DEPLOY_PAGES == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

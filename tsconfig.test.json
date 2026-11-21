@@ -1,0 +1,34 @@
+{
+  // Node code with app and browser types: Vitest runs tests in jsdom, and some scripts import app code
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "types": [
+      "dom-chromium-ai",
+      "dom-view-transitions",
+      "vite/client",
+      "node",
+      "@testing-library/jest-dom"
+    ],
+    // Widget sandbox sources that tests import follow upstream conventions, see its own `tsconfig.json`
+    "noImplicitReturns": false,
+    "tsBuildInfoFile": ".cache/.tsconfig.test.tsbuildinfo"
+  },
+  // Ambient types for widget sandbox sources that tests import; `files` is not filtered by `exclude`
+  "files": ["packages/engine/src/lib/widget-sandbox/src/types.d.ts"],
+  "include": [
+    "packages/engine/src",
+    "packages/*/src/**/*.test.ts",
+    "tests",
+    "dev/artwork",
+    "dev/buildShowcase.ts",
+    "dev/checkCapabilities.ts",
+    "dev/checkLangPacks.ts",
+    "dev/generateInitialLangFallback.ts",
+    "dev/generateLangTypes.ts",
+    "dev/tgsToAvif.ts",
+    "playwright.config.ts"
+  ],
+  "exclude": [
+    "packages/engine/src/lib/widget-sandbox"
+  ]
+}

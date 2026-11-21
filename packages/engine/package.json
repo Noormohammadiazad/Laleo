@@ -1,0 +1,19 @@
+{
+  "name": "laleo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Protocol-agnostic messaging UI engine",
+  "author": "Laleo contributors",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "exports": {
+    ".": "./entries/index.ts",
+    "./runtime": "./entries/runtime.ts",
+    "./service-worker": "./entries/service-worker.ts",
+    "./brand": "./entries/brand.ts",
+    "./package.json": "./package.json"
+  },
+  "dependencies": {
+    "@laleo/protocol": "1.0.0"
+  }
+}
